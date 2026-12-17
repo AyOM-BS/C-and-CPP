@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BTree/BTree.vcxproj" Id="405db0bd-1e95-4052-9650-b40e6e6c5f61" />
+</Solution>

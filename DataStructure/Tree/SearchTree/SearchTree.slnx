@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SearchTree/SearchTree.vcxproj" Id="2c3baf38-8c4c-4418-ac03-c65485883b35" />
+</Solution>

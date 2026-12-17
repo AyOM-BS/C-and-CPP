@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SeparateChaining/SeparateChaining.vcxproj" Id="1234377d-4e66-427d-a619-4dd2b40c966a" />
+</Solution>

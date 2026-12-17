@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SpalyTree/SpalyTree.vcxproj" Id="c9083cdc-6a43-448b-900e-65eacf868e3c" />
+</Solution>
